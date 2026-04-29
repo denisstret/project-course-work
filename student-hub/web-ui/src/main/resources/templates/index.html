@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студенческий хаб</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Студенческий хаб</h1>
+        
+        <div class="main-content">
+            <div class="section notes-section">
+                <h2>Заметки</h2>
+                
+                <div class="add-form">
+                    <input type="text" id="note-title" placeholder="Заголовок заметки">
+                    <textarea id="note-content" placeholder="Текст заметки"></textarea>
+                    <button onclick="addNote()">Добавить заметку</button>
+                </div>
+                
+                <div class="items-list" id="notes-list">
+                </div>
+            </div>
+            
+            <div class="section deadlines-section">
+                <h2>Дедлайны</h2>
+                
+                <div class="add-form">
+                    <input type="text" id="deadline-task-name" placeholder="Название задачи">
+                    <input type="date" id="deadline-due-date">
+                    <button onclick="addDeadline()">Добавить дедлайн</button>
+                </div>
+                
+                <div class="items-list" id="deadlines-list">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/js/app.js"></script>
+</body>
+</html>

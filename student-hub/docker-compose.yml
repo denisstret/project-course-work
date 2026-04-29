@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  notes-db:
+    image: postgres:15
+    container_name: notes-db
+    environment:
+      POSTGRES_DB: notes_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - notes-data:/var/lib/postgresql/data
+
+  deadlines-db:
+    image: postgres:15
+    container_name: deadlines-db
+    environment:
+      POSTGRES_DB: deadlines_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5434:5432"
+    volumes:
+      - deadlines-data:/var/lib/postgresql/data
+
+volumes:
+  notes-data:
+  deadlines-data:
